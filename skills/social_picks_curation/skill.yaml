@@ -1,5 +1,0 @@
-name: "social_picks_curation"
-title: "Social Picks Curation"
-description: "Curate a short set of worthwhile posts from a social timeline or feed, verifying each pick against its official source before sharing it."
-category: "Work and knowledge"
-include_in_prompt: true
