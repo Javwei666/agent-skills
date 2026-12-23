@@ -1,5 +1,0 @@
-name: "capability_scout"
-title: "Capability Scout"
-description: "Find a missing capability safely by checking built-in skills, connectors and memory first, then vetting external candidates before adapting anything."
-category: "Work and knowledge"
-include_in_prompt: true
