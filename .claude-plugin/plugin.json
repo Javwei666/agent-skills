@@ -1,0 +1,19 @@
+{
+  "name": "agent-skills",
+  "version": "0.2.0",
+  "description": "Five small, audited skills for AI agents: vet before you install, verify before you share, prove before you claim done.",
+  "author": {
+    "name": "Javwei666"
+  },
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "skill-safety",
+    "capability-scout",
+    "social-curation",
+    "web-data-collection",
+    "ui-ux-design",
+    "claude-code",
+    "codex"
+  ]
+}

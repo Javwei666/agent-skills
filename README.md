@@ -14,15 +14,32 @@ whose whole job is fetching a public page you name.
 无安装脚本、不绑账号；除「抓取你指定的公开页面」那个技能外，
 都不联网。
 
+## Install / 安装
+
+```bash
+npx skills add Javwei666/agent-skills
+```
+
+Claude Code:
+
+```text
+/plugin marketplace add Javwei666/agent-skills
+/plugin install agent-skills@javwei666
+```
+
+Or manually copy any `skills/<name>/` folder into your agent's skills
+directory (e.g. `~/.claude/skills/` or `~/.codex/skills/`).
+也可以手动复制 `skills/<name>/` 到你的 Agent 技能目录。
+
 ## The skills / 技能清单
 
 | Skill | What it does 做什么 | Use it when 适用场景 |
 |---|---|---|
-| [capability_scout](skills/capability_scout/SKILL.md) | Six-dimension safety/cost/fit scoring for external skills & plugins before adopting them 对外部技能/插件做安全、成本、契合六维打分 | Someone recommends a skill, plugin, or MCP server; fake-skill scares 有人推荐技能/插件时；防假技能 |
-| [social_picks_curation](skills/social_picks_curation/SKILL.md) | Curate few worthwhile posts, each verified against its official source 精选少量帖子并逐条核官方源 | Timeline digests, curated shares 时间线精选分享 |
-| [agent_ops_review](skills/agent_ops_review/SKILL.md) | Plan by risk, debug by root cause, verify with fresh evidence 按风险规划、查根因、拿新证据验收 | Complex multi-step agent work 复杂多步任务 |
-| [web_data_collection](skills/web_data_collection/SKILL.md) | Compliant public-page collection: robots, rate limits, no bypass 合规采集公开页：守 robots、限速、不绕墙 | Batch-reading public pages 批量读公开页面 |
-| [ui_ux_design](skills/ui_ux_design/SKILL.md) | Style/palette/typography as a system, contrast-checked 风格配色字体成系统、查对比度 | Building pages & apps 做页面和应用 |
+| [capability-scout](skills/capability-scout/SKILL.md) | Six-dimension safety/cost/fit scoring for external skills & plugins before adopting them 对外部技能/插件做安全、成本、契合六维打分 | Someone recommends a skill, plugin, or MCP server; fake-skill scares 有人推荐技能/插件时；防假技能 |
+| [social-picks-curation](skills/social-picks-curation/SKILL.md) | Curate few worthwhile posts, each verified against its official source 精选少量帖子并逐条核官方源 | Timeline digests, curated shares 时间线精选分享 |
+| [agent-ops-review](skills/agent-ops-review/SKILL.md) | Plan by risk, debug by root cause, verify with fresh evidence 按风险规划、查根因、拿新证据验收 | Complex multi-step agent work 复杂多步任务 |
+| [web-data-collection](skills/web-data-collection/SKILL.md) | Compliant public-page collection: robots, rate limits, no bypass 合规采集公开页：守 robots、限速、不绕墙 | Batch-reading public pages 批量读公开页面 |
+| [ui-ux-design](skills/ui-ux-design/SKILL.md) | Style/palette/typography as a system, contrast-checked 风格配色字体成系统、查对比度 | Building pages & apps 做页面和应用 |
 
 Companion repo: [ppt-studio-skill](https://github.com/Javwei666/ppt-studio-skill)
 — scene-first presentation routing (editable PPTX / HTML slides / Gamma).
@@ -46,10 +63,10 @@ git clone https://github.com/Javwei666/agent-skills.git
 
 Or download a single `SKILL.md` and place it wherever your agent
 loads skills from. Scripts are optional helpers; read them before
-running — that is literally what capability_scout teaches.
+running — that is literally what capability-scout teaches.
 
 也可以只下载单个 `SKILL.md` 放到你的 Agent 加载技能的目录。
-脚本是可选辅助，运行前先读一遍——这正是 capability_scout 教的事。
+脚本是可选辅助，运行前先读一遍——这正是 capability-scout 教的事。
 
 ## How this was made / 来源与致谢
 
@@ -61,17 +78,17 @@ chosen and what was left out.
 方法经审计后吸收改写，不含第三方代码、模板或原文。
 选这五个、舍弃其余的理由见 docs/selection.md。
 
-- capability_scout — scoring rubric adapted from the plugin-eval
+- capability-scout — scoring rubric adapted from the plugin-eval
   method in [openai/plugins](https://github.com/openai/plugins).
-- agent_ops_review — planning/debugging/verification methods adapted
+- agent-ops-review — planning/debugging/verification methods adapted
   from the superpowers plugin in openai/plugins.
-- web_data_collection — compliance-first subset inspired by
+- web-data-collection — compliance-first subset inspired by
   [Scrapling](https://github.com/D4Vinci/Scrapling) (BSD-3), with its
   anti-bot bypass deliberately excluded.
-- ui_ux_design — system-first design method adapted from
+- ui-ux-design — system-first design method adapted from
   nextlevelbuilder/ui-ux-pro-max-skill (MIT) and the product-design
   plugin in openai/plugins; palette data is a small curated set.
-- social_picks_curation — distilled from daily curation practice,
+- social-picks-curation — distilled from daily curation practice,
   including a correction after sharing a deprecated project.
 
 ## License / 许可证

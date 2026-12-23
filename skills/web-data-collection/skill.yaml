@@ -1,0 +1,5 @@
+name: "web-data-collection"
+title: "Web Data Collection"
+description: "Collect public web page data compliantly: check robots and terms, rate-limit, no stealth bypass or cookies, and export clean text or Markdown with sources."
+category: "Work and knowledge"
+include_in_prompt: true

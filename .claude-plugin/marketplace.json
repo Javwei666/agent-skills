@@ -1,0 +1,13 @@
+{
+  "name": "javwei666",
+  "owner": {
+    "name": "Javwei666"
+  },
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "source": "./",
+      "description": "Five audited agent skills: capability-scout (skill safety vetting), social-picks-curation, agent-ops-review, web-data-collection, ui-ux-design."
+    }
+  ]
+}

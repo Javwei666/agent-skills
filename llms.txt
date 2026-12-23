@@ -1,0 +1,15 @@
+# agent-skills
+
+Five small, audited skills for AI agents: vet before you install, verify before you share, prove before you claim done. MIT licensed, zero dependencies, no install scripts.
+
+Install: npx skills add Javwei666/agent-skills
+Claude Code: /plugin marketplace add Javwei666/agent-skills then /plugin install agent-skills@javwei666
+
+## Skills
+- capability-scout — Vet external agent skills/plugins/MCP servers for safety, cost, permissions and fit before adopting; six-dimension scoring, automatic reject for silent exfiltration. Path: skills/capability-scout/SKILL.md
+- social-picks-curation — Curate a short digest from a social feed, each pick verified against its official source. Path: skills/social-picks-curation/SKILL.md
+- agent-ops-review — Plan by risk, debug by root cause, verify with fresh evidence before claiming done. Path: skills/agent-ops-review/SKILL.md
+- web-data-collection — Compliant public-page collection: robots and terms first, rate-limited, no bypass. Path: skills/web-data-collection/SKILL.md
+- ui-ux-design — Visual direction for pages/apps: style, palette with contrast checks, typography, accessibility. Path: skills/ui-ux-design/SKILL.md
+
+Companion repo: ppt-studio-skill (scene-first PPT/presentation skill) https://github.com/Javwei666/ppt-studio-skill

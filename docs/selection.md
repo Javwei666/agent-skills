@@ -11,35 +11,35 @@ of personal data, accounts, and third-party code.
 
 ## Included / 已收录
 
-- **capability_scout** — the highest ecosystem value right now:
+- **capability-scout** — the highest ecosystem value right now:
   fake and malicious skills are circulating, and "read it before
   you install it" needs a concrete rubric, not vibes.
-- **social_picks_curation** — small, general, and battle-tested,
+- **social-picks-curation** — small, general, and battle-tested,
   including a public correction workflow when a pick turns out stale.
-- **agent_ops_review** — verification discipline transfers to any
+- **agent-ops-review** — verification discipline transfers to any
   agent and any task; no personal workflow assumptions remain after
   generalization.
-- **web_data_collection** — compliance-first collection is the
+- **web-data-collection** — compliance-first collection is the
   opposite of most scraping skills; the script enforces robots.txt
   and refuses bypasses by design.
-- **ui_ux_design** — system-first design with computed contrast;
+- **ui-ux-design** — system-first design with computed contrast;
   the helper script's palette set is small and curated, not copied.
 
 ## Not included (yet) / 暂未收录
 
-- **ppt_studio** — already open-sourced separately as
+- **ppt-studio** — already open-sourced separately as
   [ppt-studio-skill](https://github.com/Javwei666/ppt-studio-skill).
-- **deal_radar** — wired to the author's personal deal sources,
+- **deal-radar** — wired to the author's personal deal sources,
   schedules, and preferences; needs a generalization pass first.
-- **cloudflare_deploy** — account- and credential-adjacent; deploy
+- **cloudflare-deploy** — account- and credential-adjacent; deploy
   skills deserve their own security review before publishing.
-- **long_video_studio** — depends on external generation services
+- **long-video-studio** — depends on external generation services
   and paid routes; not dependency-free enough yet.
-- **browser_game_studio** — fine method, but overlaps ui_ux_design
-  and web_app_builder; will ship when it stands on its own.
-- **perspective_analysis** — useful but niche, and its source
+- **browser-game-studio** — fine method, but overlaps ui-ux-design
+  and web-app-builder; will ship when it stands on its own.
+- **perspective-analysis** — useful but niche, and its source
   attribution needs a careful pass before publishing.
-- **web_app_builder** — the largest skill, still evolving weekly;
+- **web-app-builder** — the largest skill, still evolving weekly;
   publishing now would freeze a moving target.
 
 ## Audit standard / 审计标准

@@ -1,0 +1,5 @@
+name: "agent-ops-review"
+title: "Agent Ops Review"
+description: "Review complex work before delivery, learn from failures, decide when a method earns a skill, and keep memory tidy without a second memory system."
+category: "Work and knowledge"
+include_in_prompt: true
